@@ -1,0 +1,11 @@
+D:\Web AI\lab6\src\main\java\com\example\DAO\VideoDAO.java
+D:\Web AI\lab6\src\main\java\com\example\Entity\Favorite.java
+D:\Web AI\lab6\src\main\java\com\example\Entity\Report.java
+D:\Web AI\lab6\src\main\java\com\example\DAO\JpaUtils.java
+D:\Web AI\lab6\src\main\java\com\example\DAO\ReportDAO.java
+D:\Web AI\lab6\src\main\java\com\example\Entity\User.java
+D:\Web AI\lab6\src\main\java\com\example\Servlet\NamedQueryServlet.java
+D:\Web AI\lab6\src\main\java\com\example\Servlet\VideoFavoriteStatusServlet.java
+D:\Web AI\lab6\src\main\java\com\example\Servlet\VideoReportServlet.java
+D:\Web AI\lab6\src\main\java\com\example\App.java
+D:\Web AI\lab6\src\main\java\com\example\Entity\Video.java

@@ -1,0 +1,11 @@
+com\example\DAO\JpaUtils.class
+com\example\Entity\Favorite.class
+com\example\Entity\Video.class
+com\example\Entity\User.class
+com\example\App.class
+com\example\DAO\ReportDAO.class
+com\example\Servlet\NamedQueryServlet.class
+com\example\Servlet\VideoReportServlet.class
+com\example\Entity\Report.class
+com\example\Servlet\VideoFavoriteStatusServlet.class
+com\example\DAO\VideoDAO.class
